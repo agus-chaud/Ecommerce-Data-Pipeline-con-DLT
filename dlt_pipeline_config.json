@@ -1,0 +1,23 @@
+{
+  "id": "fdc7f5ad-995b-4bbf-a641-9409e52c564c",
+  "pipeline_type": "WORKSPACE",
+  "name": "New Pipeline 2026-05-06 10:56",
+  "configuration": {
+    "source_path": "/Volumes/main/default/ecommerce_data"
+  },
+  "libraries": [
+    {
+      "glob": {
+        "include": "/Workspace/Users/aguschaud@gmail.com/New Pipeline 2026-05-06 10:56/transformations/**"
+      }
+    }
+  ],
+  "schema": "default",
+  "continuous": false,
+  "development": false,
+  "photon": true,
+  "channel": "CURRENT",
+  "catalog": "main",
+  "serverless": true,
+  "root_path": "/Workspace/Users/aguschaud@gmail.com/New Pipeline 2026-05-06 10:56"
+}
