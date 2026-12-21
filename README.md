@@ -1,9 +1,12 @@
-# E-commerce Data Pipeline: Medallion Architecture con Delta Live Tables (DLT)
+# Pipeline de e-commerce en Databricks con Delta Live Tables
 
-## Descripción del proyecto
+**Pipeline que suma solo los archivos nuevos de ventas y clientes, separa los pedidos con errores y deja listas las métricas diarias y una vista única de cada cliente.**
 
-Este proyecto implementa un pipeline de datos robusto y escalable utilizando Delta Live Tables (DLT) en Databricks.  
-La arquitectura sigue el patrón **Medallion Architecture** (**Bronze**, **Silver**, **Gold**) para procesar datos de ventas, productos y cambios en el estado de clientes (CDC), garantizando integridad mediante reglas de calidad automatizadas.
+`Databricks` · `PySpark` · `Delta Live Tables` · `Auto Loader` · `Unity Catalog`
+
+- **Problema:** ventas, productos y clientes llegan en archivos distintos, con errores y cambios constantes.
+- **Solución:** carga incremental, reglas de calidad y actualización automática de altas, cambios y bajas de clientes (CDC).
+- **Resultado:** 8 tablas en 3 capas. Los pedidos sin id o con monto cero o negativo van a una tabla de cuarentena, sin frenar el pipeline.
 
 ## Diagrama del pipeline DLT
 
